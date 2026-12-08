@@ -1,0 +1,13 @@
+body
+{
+  background-color: powderblue;
+}
+h1
+{
+  color: blue; border: 5px double green;
+}
+p
+{
+  color: red;
+  background-color: Yellow;
+}
